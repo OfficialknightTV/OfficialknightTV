@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/mbani/MBANI_ICON_METALLIC_TRANSPARENT.svg" width="105" alt="MBANI icon">
+  <img src="assets/mbani/MBANI_ICON_METALLIC_TRANSPARENT.png" width="105" alt="MBANI icon">
 </p>
 
 <p align="center">
-  <img src="assets/mbani/MBANI_WORDMARK_METALLIC_TRANSPARENT.svg" width="540" alt="MBANI">
+  <img src="assets/mbani/MBANI_WORDMARK_METALLIC_TRANSPARENT.png" width="540" alt="MBANI">
 </p>
 
 # Merveille Okouya
@@ -51,3 +51,7 @@ Additional MBANI research and engineering projects are maintained privately.
 This profile documents only material intentionally released for public viewing.
 
 Detailed MBANI Labs methods, private benchmark work, proprietary operating logic, internal research procedures, source material, and unpublished experiments remain private unless explicitly released.
+
+## Brand assets and rights
+
+© 2026 MBANI. All rights reserved. MBANI brand imagery is provided for identification only. Public display does not grant a license for reuse, modification, or redistribution except as permitted by applicable law. See [brand asset usage notice](assets/mbani/README.md).
