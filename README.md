@@ -8,50 +8,37 @@
 
 # Merveille Okouya
 
-**Independent AI systems researcher & builder · MBANI**
+**Early-career operations & technology | AI-assisted projects, data and automation**
 
-I build and test AI, automation, data, and software systems under the **MBANI** identity.
+I look for practical problems, clarify what is needed, use AI tools to help build solutions, and review the result. I’m developing through hands-on projects and looking for an entry-level opportunity where I can contribute, learn, and take responsibility.
 
-## MBANI
-
-MBANI is the parent identity for my research, engineering, and systems work.
-
-**MBANI Labs** — research, experimentation, and capability exploration.
-
-**MBANI Systems** — implementation and operational delivery.
-
-**MBANI Nexus** — private internal infrastructure supporting MBANI work.
-
-Internal methods, operating procedures, research workflows, decision frameworks, unpublished evaluation systems, and proprietary architecture are intentionally not published here.
+**Portfolio:** [View my portfolio and project case studies](https://officialknighttv.github.io/merveille-mbani-portfolio/)  
+**Kaggle:** [View my Kaggle profile](https://www.kaggle.com/merveillembani)
 
 ## Selected work
 
-### Merveille OS
+- **MBANI Academy Learning Studio** — an offline-first learning experience prototype. The portfolio case study describes the problem, my AI-assisted approach, and the review work.
+- **CSV cleanup with a review queue** — a practical data-cleanup example with a review flow and exportable sample.
 
-Local-first desktop software prototype for personal workflow and structured state management.
+See both in the [portfolio](https://officialknighttv.github.io/merveille-mbani-portfolio/).
 
-### Python Practice Vault
+## Experience
 
-Python automation and learning-tooling project for organizing and maintaining local development work.
+- Volunteer IT Specialist — Greenview College
+- Retail, Stock, Sales & Management — Muhammad’s Curtains
 
-Additional MBANI research and engineering projects are maintained privately.
+## Current interests
 
-## Focus areas
+- AI-assisted project development
+- Data cleaning and analysis
+- Python and practical automation
+- Operations and technology problem-solving
 
-- AI systems
-- agent reliability
-- automation engineering
-- data systems
-- Python
-- full-stack prototyping
-- deployment and infrastructure testing
+## About MBANI
 
-## Public-work policy
-
-This profile documents only material intentionally released for public viewing.
-
-Detailed MBANI Labs methods, private benchmark work, proprietary operating logic, internal research procedures, source material, and unpublished experiments remain private unless explicitly released.
+MBANI is my project identity for technology and systems work. This profile links to selected public examples; private project internals are not included.
 
 ## Brand assets and rights
 
-© 2026 MBANI. All rights reserved. MBANI brand imagery is provided for identification only. Public display does not grant a license for reuse, modification, or redistribution except as permitted by applicable law. See [brand asset usage notice](assets/mbani/README.md).
+© 2026 MBANI. All rights reserved. MBANI brand imagery is provided for identification only. Public display does not grant a license for reuse, modification, or redistribution except as permitted by applicable law. See the [brand asset usage notice](assets/mbani/README.md).
+
